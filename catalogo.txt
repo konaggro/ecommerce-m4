@@ -1,0 +1,5 @@
+1,Polera,ropa,5990
+2,Pantalón,ropa,19990
+3,Computador,tecnologia,549990
+4,Taza,hogar,4990
+5,Airpods,tecnologia,59990

@@ -1,0 +1,14 @@
+
+---COMPRA---
+clienteCliente
+fecha:2026-05-06 23:33:08.003558
+Tazax6=$29940
+TOTAL:$29940
+
+---COMPRA---
+clienteCliente
+fecha:2026-05-07 00:23:25.611716
+Notebookx1=$549990
+TOTAL:$572980
+Audífonosx1=$22990
+TOTAL:$572980
